@@ -1,0 +1,209 @@
+﻿Id,Area,City,RName,Price,Rating,Reviews,Food_Type,Address,Delivery_Time
+342848,Maninagar,Ahmedabad,Toast And Grill By Choice,300.0,2.9,80,Fast Food,,46.0
+314426,rohini,Delhi,Natural Ice Cream,150.0,4.4,50,Ice Cream,Sector 8,35.0
+438825,Paschim Vihar,Delhi,Moms Kitchen,250.0,2.9,80,"Indian, Seafood",Paschim Vihar,56.0
+302687,Rohini,Delhi,Barbeque Nation,600.0,3.5,100,"North Indian, Mughlai, Seafood, Biryani, Desserts, Kebabs",Unity One Mall 6Th Floor,44.0
+463779,Navrangpura,Ahmedabad,Gully Nukkad,300.0,2.9,80,"Snacks, Indian, British, Italian, Beverages",Navrangpura,44.0
+404088,Jadavpur,Kolkata,Cfk,500.0,,80,"Pizzas, Pastas, Fast Food",Jadavpur,90.0
+105418,Nangloi,Delhi,Banke Bihari Restaurant,300.0,3.6,100,"Street Food, Desserts",Nangloi,54.0
+19197,Ballygunge,Kolkata,China Whites,1000.0,4.1,50,"Indian, Chinese",Near Prapti,73.0
+28370,selimpur,Kolkata,Marhaba,400.0,4.2,50,"Mughlai, Indian, Tandoor, Biryani",Opp. Jodhpur Park Post Office,81.0
+186879,Rohini,Delhi,Shakespeer,300.0,2.9,80,,Rohini,62.0
+3009,Ballygunge,Kolkata,Hotel Swagath,450.0,4.6,100,North Indian Chinese South Indian,Hazra Road,63.0
+443452,Shivaji Nagar,Pune,PRAKASH SNACK CENTER,100.0,2.9,80,"Fast Food, Snacks",Shivaji Nagar,37.0
+335812,Rohini,Delhi,Little London,,2.9,80,"Chinese, Continental, Pizzas, Pastas, Snacks, Fast Food",Rohini,40.0
+124585,Sector 15 Rohini,Delhi,Gurdass Man Dhaba,300.0,3.9,100,Indian,Rohini,49.0
+437300,Nallakunta & Vidyanagar,Hyderabad,Paratha Envy,280.0,2.9,80,North Indian,Nallakunta & Vidyanagar,40.0
+50384,Nungambakkam,Chennai,Id,300.0,4.4,500,South Indian,Pushpa Nagar Main Road - Nungambakkam,59.0
+211185,Periyamet,Chennai,Mcrennett,350.0,4.3,20,Bakery,Purasawalkam,37.0
+24448,Uppal,Hyderabad,Gayathri Tiffins,200.0,3.9,100,South Indian,Habsiguda,61.0
+439476,nallakunta & vidyanagar,Hyderabad,Hyderabadish,300.0,4.2,20,"Indian, Biryani, Kebabs",Kavadiguda,45.0
+440957,Kalina Ck,Mumbai,Ghee And Turmeric,500.0,4.5,50,"North Indian, Tandoor, Punjabi, Beverages, Desserts, Mughlai",Kalina Ck,38.0
+444178,Indiranagar,Bangalore,MAGNOLIA BAKERY,500.0,4.6,100,"Desserts, Bakery, Ice Cream",Indiranagar,54.0
+372208,Rohini,Delhi,Moonmoon - Juicy Crustwiches,300.0,4.3,100,"Fast Food, American, Snacks, Beverages",Rohini,40.0
+364099,Bandra Area,Mumbai,Sassy Teaspoon,300.0,4.0,20,"Desserts, Bakery",Kolivery Village,38.0
+434748,Navrangpura,Ahmedabad,Coffee Byus,200.0,2.9,80,"Italian, Beverages, Continental",Navrangpura,46.0
+370370,Rohini,Delhi,Oye Chhotu,300.0,2.9,80,"Mughlai, North Indian, Tandoor",Rohini,47.0
+296634,Paikpara,Kolkata,Deli Bread,,,100,"Chinese, Biryani, North Indian",Dumdum,63.0
+361537,Sector 8,Delhi,Raja Bhoj & Co.,300.0,2.9,80,"Tandoor, Indian",Rohini,57.0
+212837,Alwarpet,Chennai,Teppan,1000.0,4.6,20,Japanese,Alwarpet,75.0
+9104,Vasanth Nagar,Bangalore,Rolls On Wheels,300.0,4.3,100,Fast Food,Cunnigham Road,38.0
+435979,Jubilee Hills,Hyderabad,Nue Cafe,800.0,3.9,20,"Pastas, Snacks, Salads, Juices, Sweets, Bakery, Beverages, Continental, Italian",Jubilee Hills,73.0
+10485,Visharant Wadi,Pune,Rk Pure Veg,300.0,3.8,500,"Mughlai, North Indian, Chinese",Tingre Nagar,62.0
+165375,Paikpara,Kolkata,Shyamali'S Fast Food Centre,200.0,,20,"Indian, Chinese",Shyamali'S Fast Food Centre,
+375593,Gulbai Tekra,Ahmedabad,The American Eatery | Superdonuts,600.0,4.5,50,"American, Desserts, Beverages",Navrangpura,35.0
+900010,,Bangalore,Shawarma21,150.0,4.3,20,"Arabian, Fast Food",,54.0
+391672,Sarthana,Surat,Laxmi Dhosa Centre,250.0,,80,"South Indian, Chinese, Fast Food",Sarthana,51.0
+92282,Langar Houz,Hyderabad,Dairy Den,200.0,4.2,20,Ice Cream Desserts Beverages,Gudimalkapur,54.0
+389187,Piplod,Surat,Moonstruck Coffee,500.0,2.9,80,Beverages,Piplod,58.0
+263204,Purasaiwakkam,Chennai,The Greenhouse Barbecue,900.0,,20,Barbecue,Kilpauk,50.0
+11255,Bandra East,Mumbai,Only Parathas ( Pure Veg ),200.0,4.3,100,"Street Food, North Indian",Ramkrishna Paramhans Road,48.0
+449454,Piplod,Surat,The Hidden Wok,200.0,2.9,80,Chinese,Piplod,60.0
+305843,Koramangala,Bangalore,That Pizza Place,500.0,4.3,50,"Pizzas, Italian, Fast Food, Desserts, Continental, Mediterranean, American, Mexican, Indian, Combo, Beverages, Bakery, French, Sweets, European, Lebanese, Snacks",Nanjappa Reddy Layout Koramangala,
+114912,Paldi,Ahmedabad,Paldi Juice Corner,,4.1,100,"Beverages, Juices",Paldi,25.0
+39323,Malakpet,Hyderabad,DE' CAFE STUDIO,300.0,3.4,20,"Continental, American, Italian",Nalgonda X Road,39.0
+14176,Shivajinagar,Pune,Mahabaleshwar Berry Bash,250.0,2.9,80,"Ice Cream, Desserts",Fc Road,39.0
+443235,Kothapet & Dilsukhnagar,Hyderabad,Sri Raghavendra Tiffins & Meals,280.0,,80,South Indian,Kothapet & Dilsukhnagar,48.0
+397995,rohini,Delhi,The Godfathers Cafe,350.0,2.9,80,"Fast Food, Beverages",Rohini,62.0
+430458,Kothrud,Pune,Oasis The Royal Biryani,500.0,3.6,20,"Biryani, North Indian, Beverages, Combo, Desserts",Kothrud,60.0
+126480,Andheri East,Mumbai,Marol Darbar,300.0,3.8,50,,Andheri East,54.0
+367127,Jayanagar,Bangalore,Jaynagar Thindi Mane,200.0,2.9,80,"South Indian, North Indian, Chinese, Beverages, Chaat",Jayanagar,54.0
+198051,Sarthana,Surat,Green Foods,200.0,2.9,80,Indian,Yogi Chowk,54.0
+3438,Basavanagudi,Bangalore,Harshi Super Sandwich,100.0,3.7,20,,East Anjaneya Temple Road,55.0
+121809,Vishala,Ahmedabad,Punjabi Point,250.0,4.1,20,North Indian,Vasna,45.0
+437955,Janakpuri,Delhi,The Burger Company,300.0,2.9,80,"Fast Food, Beverages",Janakpuri,78.0
+246644,Rohini,Delhi,Meal Studio,250.0,3.9,20,"North Indian, Indian, Combo, Desserts, Beverages, Home Food, Healthy Food, Thalis, Maharashtrian",Rohini,32.0
+275137,,Bangalore,A Naidu'S Ootada Mane,250.0,3.6,50,Indian,2Nd Main Road,52.0
+900002,Khairtabad,Hyderabad,The Just Biryani,200.0,4.3,20,,Road 12,54.0
+395928,Hatibagan,Kolkata,Grameen Kulfi,120.0,4.6,100,"Ice Cream, Desserts",Arabinda Sarani,39.0
+16448,Kothrud,Pune,Mirch Masala Resto Bar,800.0,4.5,100,"North Indian, Chinese",Near Vandevi Mandir,63.0
+900009,New Malakpet,Hyderabad,Melting Pot,400.0,3.7,50,"Chinese, North Indian",Kothapet & Dilsukhnagar,43.0
+50266,Dilsukhnagar,Hyderabad,Mr.Pulao,200.0,3.6,500,"Andhra, South Indian, Biryani",Krishna Nagar,41.0
+461164,Majestic,Bangalore,Himadri Ice Cream,250.0,2.9,80,"Ice Cream, Beverages, Desserts",Majestic,40.0
+106033,,Pune,POTOBA,300.0,4.4,500,"Maharashtrian, North Indian, Chinese",Kothrud,55.0
+36192,Navrangpura,Ahmedabad,R.K.Centre,200.0,4.1,500,"Fast Food, South Indian, Pizzas, Pastas, Chinese",Navrangpura,38.0
+240217,Kothrud,Pune,Dinewise,200.0,4.5,100,Indian,Kothrud,54.0
+99886,Rohini,Delhi,New Punjabi Dhaba,300.0,3.3,50,North Indian,Rohini,47.0
+416212,Vastrapur,Ahmedabad,Vanilla Sky,300.0,2.9,80,Chinese,Vastrapur,51.0
+322153,Powai Area,Mumbai,Mainland China,850.0,4.4,100,"Chinese, Asian",Powai Area,57.0
+209379,Begampura,Surat,Shree Kheteswar Mithaiwala,200.0,,20,Sweets,Begampura,33.0
+261581,Thousand Lights,Chennai,The Samosa Factory,,4.5,500,Snacks,Nungambakkam,46.0
+407191,royapettah,Chennai,Flameh Shawarma,220.0,,80,"Arabian, Beverages",Royapettah,53.0
+900003,Janakpuri,Delhi,The Burger Company,300.0,2.9,80,"Fast Food, Beverages",Janakpuri,78.0
+76890,Adajan,Surat,Kshitij Restaurant,350.0,4.5,100,"North Indian, Punjabi, Rajasthani, Gujarati, Thalis, Chinese, Home Food, Desserts, Sweets, Snacks, Indian, Beverages",,39.0
+417454,Sri Nagar,Delhi,Calcutta Mithai,200.0,,50,"Chaat, Sweets",Nsp,57.0
+442292,Shivaji Nagar,Pune,The Pizza Box,299.0,2.9,80,Italian,Shivaji Nagar,44.0
+362543,Sadashiv Peth,Pune,Fish Curry Rice,1000.0,4.5,100,"Maharashtrian, Seafood, Malwani",Swargate,34.0
+306701,,Bangalore,Kalmane Koffees,350.0,,80,Cafe,Malleshwaram,
+252782,Koramangala,Bangalore,Aramane Donne Biriyani,300.0,4.3,100,Indian,Koramangala,49.0
+443938,swargate,Pune,Wok N Roll,1.0,2.9,80,"Chinese, Snacks",Swargate,39.0
+170538,Indiranagar,Bangalore,Side Dish,200.0,4.0,20,"Tandoor, North Indian, Chinese, Snacks, Beverages, Desserts",Indiranagar Double Road,53.0
+105291,Naranpura,Ahmedabad,Anand Bhajipav And Pulav,300.0,3.7,20,"Fast Food, North Indian",Naranpura,40.0
+411031,Chembur,Mumbai,Zaika Restaurant,200.0,3.5,50,Chinese Biryani Tandoor,Chembur,57.0
+291742,Thousand Lights,Chennai,It'S Waffle Time,300.0,2.9,80,Cafe,Nungambakkam,51.0
+343566,Kuber Nagar,Ahmedabad,Cake Adda,100.0,2.9,80,"Bakery, Desserts, Combo, Indian",Naroda,80.0
+400394,Varachha,Surat,Jk'S Food Corner,200.0,2.9,80,"Chinese, Pizzas",Amroli,71.0
+19344,Kurla,Mumbai,Deluxe Restaurant,400.0,4.2,500,"Mughlai, Chinese",Kurla,33.0
+434505,wanowrie,Pune,Kerala Express,300.0,2.9,80,"North Indian, Indian",Wanowrie,70.0
+900008,Adajan,Surat,Kshitij Restaurant,350.0,4.5,100,"North Indian, Punjabi, Rajasthani, Gujarati, Thalis, Chinese, Home Food, Desserts, Sweets, Snacks, Indian, Beverages",,39.0
+396391,Scruz Bandra East,Mumbai,Elvics Kitchen,300.0,4.9,20,Chinese Indian Beverages,Scruz Bandra East,48.0
+453319,Swargate,Pune,King Of Chinese,200.0,2.9,80,Chinese,Swargate,48.0
+380177,Athwa,Surat,Food On Way,200.0,4.2,100,"North Indian, Fast Food, Chinese, Biryani, Pizzas, Street Food",Parvat Patiya,46.0
+14107,Alwarpet,Chennai,CAFE DE PARIS,500.0,2.9,80,Continental,Alwarpet,69.0
+98251,Kurla,Mumbai,Food Wonder Snacks And Chaat,350.0,2.9,80,"North Indian, Fast Food, South Indian",Ghatkopar Vikhroli,39.0
+452988,Kurla,Mumbai,The Tasty Cake,450.0,,80,"Bakery, Desserts",Kurla,35.0
+361497,Vishrantwadi,Pune,Chinese Culture,300.0,3.8,100,"Chinese, Fast Food, Malaysian, Asian, Indian, Beverages, Snacks, Desserts, Combo",Vishrantwadi,71.0
+256608,Indiranagar,Bangalore,1131 Bar+Kitchen,1200.0,3.9,20,Indian,Indiranagar,60.0
+430988,Navrangpura,Ahmedabad,Michael'S Icecream Burger,350.0,2.9,80,"Continental, Beverages, Desserts",Navrangpura,45.0
+53934,Purasaiwakkam,Chennai,Ibaco,800.0,4.7,50,"Ice Cream, Desserts",Purasaiwalkam,35.0
+85725,Athwa,Surat,Maharaja,150.0,2.9,80,"Fast Food, Beverages",Bhatar Road,30.0
+464,Sivanchetti Gardens,Bangalore,Urban Solace,500.0,2.9,80,"American, Continental",Ulsoor Lake,
+10522,Park Street Area,Kolkata,Flurys Park Street,1000.0,4.5,100,Continental,Park Street,45.0
+334172,Shanti Nagar,Bangalore,Rajasthani Dhaba,200.0,3.8,100,North Indian,Shantinagar,40.0
+231795,Shanti Nagar,Bangalore,Salasar Balaji Restaurant,200.0,2.9,80,North Indian,Shantinagar,54.0
+424336,Lake Town,Kolkata,Patta Dona,,2.9,80,Indian Continental Beverages Fast Food,Lake Town,86.0
+386524,burrabazar,Kolkata,Celebration,300.0,2.9,80,"Desserts, Bakery",Burrabazar,52.0
+304448,Chembur,Mumbai,Fat Panda,350.0,2.9,80,,Chembur,50.0
+432030,,Kolkata,Masala 21,300.0,4.2,20,Indian,Dumdum,66.0
+17069,Choolai,Chennai,Hot Chips,250.0,4.0,100,"North Indian, South Indian",Hunter Road,35.0
+230414,Bhowanipore,Kolkata,35 Bar & Lounge,1000.0,2.9,80,"Asian, Continental, Indian",Central Kolkata,70.0
+76891,athwa,Surat,Silvernest Restaurant,400.0,4.3,50,"North Indian, Punjabi, Rajasthani, Gujarati, Thalis, Chinese, Home Food, Desserts, Sweets, Snacks, Indian, Beverages",Ghod Dod Road,38.0
+106025,Surat,Surat,Hotel Modern,300.0,4.0,100,"Punjabi, Rajasthani, Gujarati, Thalis, Chinese, Home Food, Desserts, Sweets, Snacks, Indian, North Indian, Beverages",Hira Moti Market,39.0
+900005,Swargate,Pune,King Of Chinese,200.0,2.9,80,Chinese,Swargate,48.0
+26901,Agarkar Nagar,Pune,Madhav Veg Non Veg,350.0,4.2,20,"North Indian, Chinese",Camp,37.0
+131247,Adajan,Surat,MAHESH BHANDARI CHICKEN CENTER,200.0,3.7,100,North Indian,Adajan Char Rasta,46.0
+128589,Sector 8 Rohini,Delhi,Shakes House By Vhc,150.0,2.9,80,"Beverages, Continental, Italian, Combo, Desserts, Snacks",,51.0
+109791,,Delhi,Tandoori Chubara,400.0,4.2,100,Tandoor,Block-7 Pocket -1 Sector-16,52.0
+354955,Nampally,Hyderabad,Mataam Al Jazirah,300.0,4.2,50,"Desserts, Arabian, Beverages",Nampally,36.0
+15923,Choolaimedu,Chennai,Cafe Chef'S Paradise,450.0,4.2,20,"Italian, Chinese, Continental, Indian",Choolaimedu,67.0
+407691,Annanagar,Chennai,Cake Fairy,250.0,2.9,80,"Bakery, Beverages, Pizzas",Annanagar,62.0
+6745,Koti,Hyderabad,Tibbs Frankie,150.0,4.3,100,Snacks,Hanuman Tekdi Road,29.0
+900004,Lake Town,Kolkata,Patta Dona,,2.9,80,Indian Continental Beverages Fast Food,Lake Town,86.0
+438993,Santoshpur,Kolkata,Yin Yang - Pan Asian Delicacy,500.0,2.9,80,"Chinese, Desserts",Santoshpur,100.0
+381296,Juhu,Mumbai,99 Chinese,250.0,2.9,80,Chinese,Juhu,38.0
+445215,Scruz Bandra East,Mumbai,Chinese Palace,300.0,,80,"Chinese, Seafood",Scruz Bandra East,
+369534,New Nallakunta,Hyderabad,Jai Bhavani Spicy Hot Fast Food Centre,100.0,,100,"Street Food, Indian, Chinese",Chikkadpally,29.0
+58632,Choolaimedu,Chennai,NEW LOYOLA FAST FOODS,250.0,4.2,100,"Chinese, Biryani",Nelson Manickam,53.0
+59662,Thaltej,Ahmedabad,Silver Leaf,600.0,2.9,80,"Indian, Continental",Acropolis Mall Thaltej,48.0
+15963,T. Nagar,Chennai,New Andhra Meals Hotel,400.0,4.4,500,"Andhra, South Indian",T Nagar,69.0
+452544,Navrangpura,Ahmedabad,Paaji De Parathe,200.0,2.9,80,North Indian,Navrangpura,45.0
+337687,Ashok Nagar,Bangalore,Tree Tops Bar & Kitchen,800.0,2.9,80,"Indian, Fast Food, Pastas, Desserts",Central Bangalore,38.0
+70577,Khairtabad,Hyderabad,The Just Biryani,200.0,4.3,20,,Road 12,54.0
+359468,Gariahat,Kolkata,Ganguram & Sons,200.0,4.5,500,Sweets,South Kolkata,56.0
+463362,Swargate,Pune,Pizza Point,300.0,2.9,80,"Pizzas, American, Snacks",Swargate,46.0
+451616,South Kolkata,Kolkata,Cremewich,260.0,2.9,80,Ice Cream,South Kolkata,68.0
+292413,Indiranagar,Bangalore,The Salad Studio,300.0,4.4,100,"Healthy Food, Salads, Cafe, Fast Food, Beverages",Indiranagar,55.0
+37953,Navrangpura,Ahmedabad,Natural Ice Cream,150.0,4.8,100,Ice Cream,Shree Krishna Centre Near Mithakhali Six Road,30.0
+380580,Athwa,Surat,Mr. Waffle And Momos,200.0,3.4,20,"Chinese, Desserts",Athwa,46.0
+333438,Nungambakkam,Chennai,Down Sterling,200.0,2.9,80,"Continental, Snacks, Fast Food",Nungambakkam,59.0
+453591,Navrangpura,Ahmedabad,My Sugarpot,250.0,2.9,80,"Beverages, Snacks",Navrangpura,
+39109,Kilpauk,Chennai,Little North,500.0,4.3,100,"Chinese, North Indian",Kilpauk,53.0
+458110,Banjara Hills,Hyderabad,Punjab National Hotel,800.0,2.9,80,"Punjabi, North Indian",Banjara Hills,77.0
+57428,Seshadripuram,Bangalore,Happy Hours,300.0,2.9,80,"Desserts, Beverages",Old Bridge Road,53.0
+416640,Central Kolkata,Kolkata,Brunch Italino,200.0,2.9,80,Bakery Desserts Snacks,Central Kolkata,60.0
+11854,Narayanguda,Hyderabad,Taj Mahal Hotel,300.0,4.2,1000,"North Indian, Chinese, South Indian, Tandoor",,32.0
+203770,Satellite,Ahmedabad,7 Days,250.0,2.9,80,Snacks,Prahlad Nagar,48.0
+122746,Dum Dum,Kolkata,A1 Haji Fast Food Centre,,4.2,100,"Biryani, North Indian, Street Food",Near Laxmi Narayan Mandir Dum Dum,72.0
+4599,Bidhannagar,Kolkata,Balle Balle Dhaba,500.0,,1000,"North Indian, Punjabi, Biryani",Sector 1,59.0
+55251,Deccan Gymkhana,Pune,Satwik Dining Hall,200.0,2.9,80,Maharashtrian,Deccan Gymkhana,46.0
+23778,Santacruz East,Mumbai,Hotel Sudarshan,400.0,4.4,500,"South Indian, Indian, Chinese",Jawaharlal Nehru Road Vakola,38.0
+74644,Bharthana,Surat,BURGER KING,350.0,4.2,1000,"American, Fast Food",Bhadani Era Vip Road,52.0
+404427,Naranpura,Ahmedabad,La Pino'Z Pizza,400.0,4.3,500,Pizzas,Naranpura,39.0
+378601,Navrangpura,Ahmedabad,Baskin Robbins,250.0,3.7,20,"Desserts, Ice Cream",C G Road,36.0
+425118,Sarthana,Surat,WATERBOMB PANI-PURI SHOP,155.0,2.9,80,Snacks,Sarthana,67.0
+167489,Golpark,Kolkata,Puchkaman,150.0,3.5,50,Fast Food,Dum Dum,77.0
+36159,Bkc,Mumbai,Devil'S Kitchen,200.0,2.9,80,Fast Food,Government Colony Bandra,47.0
+372329,Chembur,Mumbai,Ivy Restaurant,1500.0,4.7,50,"Chinese, Seafood, Salads, Indian",Kurla,
+121913,Rohini,Delhi,Vinayak Restaurant,200.0,2.9,80,Chinese,Rohini,48.0
+78140,Begampura,Surat,Nareshbhai V Bhelwala,,4.2,1000,"Chaat, Chinese, Punjabi, North Indian, Fast Food, Street Food, Mexican, Pizzas",Bhagal,37.0
+284671,Powai Area,Mumbai,China Gate (Mahakali - Andheri East),,4.3,50,Chinese,Powai Area,70.0
+186171,Athwa,Surat,Shahi Biryani & Khichda,300.0,2.9,80,Biryani,Begampura,
+900001,Koramangala,Bangalore,Aramane Donne Biriyani,300.0,4.3,100,Indian,Koramangala,49.0
+286775,Vastrapur,Ahmedabad,The Shake.Com,200.0,2.9,80,Beverages,Vastrapur,53.0
+401975,Basavanagudi,Bangalore,Chichas,250.0,2.9,80,"Chinese, Indian",Basavanagudi,49.0
+293909,choolaimedu,Chennai,3 V'S Bistro,250.0,2.9,80,"Pizzas, Fast Food",,76.0
+455700,Scruz Bandra East,Mumbai,Arani Snacks,200.0,2.9,80,"Snacks, Juices",Scruz Bandra East,44.0
+446976,Kothrud,Pune,CAFE OCEAN 11,250.0,2.9,80,"Fast Food, Continental, Italian, Beverages",Kothrud,55.0
+303283,Richmond Town,Bangalore,Parijata Pure Veg,200.0,4.2,20,South Indian,Central Bangalore,33.0
+416587,Kilpauk,Chennai,Mr Mrs Madharasi Cafe,300.0,2.9,80,"Fast Food, Snacks, Chaat, Juices, Beverages",Kilpauk,50.0
+413483,Jayanagar,Bangalore,Golden Chai,200.0,4.3,20,"Beverages, Snacks, Fast Food",Jayanagar,50.0
+282046,Wanowrie,Pune,Punjabi Dhaba,,2.9,80,North Indian,Wanowrie,65.0
+95947,Pitam Pura,Delhi,DOSA CORNER,250.0,4.1,50,"Chinese, South Indian",Nsp,56.0
+72264,chembur,Mumbai,Raj Restaurant,700.0,4.3,1000,"Indian, Chinese",Chembur,54.0
+366828,Punjagutta,Hyderabad,Delhi Mithaiwala,250.0,4.4,500,Sweets Desserts Chaat Snacks Bakery,Ameerpet,61.0
+230287,Golpark,Kolkata,BAKE INDIA DUMDUM,250.0,4.3,20,"Bakery, Indian",Nager Bazar Flyover.Near Ils Hospitaldum Dum,87.0
+443002,Kothapet & Dilsukhnagar,Hyderabad,Rahmania Chat Corner,200.0,2.9,80,"Indian, Street Food",Kothapet & Dilsukhnagar,49.0
+407058,camp,Pune,Mayas Kitchen,199.0,4.2,20,"Indian, Salads",Camp,47.0
+377616,Athwa,Surat,Dilip Dabeli,250.0,4.2,20,"Snacks, Chaat, Fast Food",Athwa,35.0
+417977,,Chennai,C.F.C Hyderabad Dum Biryani & Fast Food,250.0,2.9,80,"Biryani, Fast Food",George Town,53.0
+57386,T. Nagar,Chennai,GOLI VADA PAV NO 1,100.0,4.1,100,"Maharashtrian, North Indian, Fast Food, Street Food",Habibullah Road,60.0
+166202,Pal Gam,Surat,Desi Videsi - The Road Side Lounge,200.0,3.4,50,"Punjabi, Fast Food, Chinese, Pizzas, Biryani, Continental, Pastas, North Indian, Pan-Asian, Street Food, Salads, Combo, Healthy Food, Thalis, Mexican, Italian, Sweets",Nr Galaxy Circle,59.0
+434848,Chembur,Mumbai,Chembur South Central,280.0,2.9,80,South Indian,Chembur,
+442164,Varachha,Surat,William Johns Pizza Varachha,502.0,2.9,80,Pizzas,Varachha,62.0
+378854,Piplod,Surat,THE WRAP CO,350.0,3.9,100,"North Indian, Snacks",Piplod,60.0
+900007,,Chennai,C.F.C Hyderabad Dum Biryani & Fast Food,250.0,2.9,80,"Biryani, Fast Food",George Town,53.0
+900006,Purasawalkam,Chennai,Tropical Fast Food,280.0,2.9,80,"Chinese, Arabian, Indian, Tandoor",Purasawalkam,40.0
+21180,Chembur,Mumbai,Wok Hei,400.0,4.2,100,"Chinese, Asian, Thai, Tibetan, Mongolian, Combo, Vietnamese, Burmese, Pan-Asian",Chembur,
+249303,New Malakpet,Hyderabad,Melting Pot,400.0,3.7,50,"Chinese, North Indian",Kothapet & Dilsukhnagar,43.0
+303210,University Area,Ahmedabad,Uncle Momo,200.0,2.9,80,Fast Food,Navrangpura,45.0
+347256,,Bangalore,Toscano'S Crafted Cakes And Desserts,600.0,4.5,20,"Desserts, Bakery",,34.0
+100825,Lake Gardens,Kolkata,New Kalpana Mistanna Bhander,200.0,4.7,1000,Desserts,162/C/408Lake Gardens,75.0
+4484,Park Street Area,Kolkata,Mocambo,1500.0,4.4,1000,"North Indian, Biryani, Continental, Italian",Park Street,62.0
+416537,Nallakunta & Vidyanagar,Hyderabad,Eat Neat,200.0,4.2,100,"Fast Food, Lebanese, Continental, Healthy Food",Nallakunta & Vidyanagar,41.0
+117012,Shivajinagar,Pune,Poona Food Truck,300.0,4.4,50,,Shivaji Nagar,49.0
+64609,Athwa,Surat,Desserts & More,200.0,4.1,100,"Desserts, Bakery",City Light,31.0
+68432,Madhupura,Ahmedabad,New Mehfil Restaurant,,4.4,100,"North Indian, Continental",Shahibagh,48.0
+7855,Modi Colony,Pune,Supriya Restaurant,400.0,4.4,1000,"North Indian, Chinese, South Indian, Fast Food, Beverages, Snacks",Opp Nehru Memorial Hall,29.0
+398873,Purasawalkam,Chennai,Tropical Fast Food,280.0,2.9,80,"Chinese, Arabian, Indian, Tandoor",Purasawalkam,40.0
+104317,Krishan Vihar,Delhi,Apni Rasoi,300.0,4.0,100,"North Indian, Chinese, Tandoor, Snacks, Pastas",Budh Vihar,35.0
+286182,Anna Nagar,Chennai,Noodle Doodle,250.0,3.7,20,"Chinese, Combo, Tibetan",Annanagar,70.0
+379251,,Bangalore,Shawarma21,150.0,4.3,20,"Arabian, Fast Food",,54.0
+18493,Sector 9 Rohini,Delhi,Apni Rasoi (Sector 9 Dc Chowk Rohini),250.0,4.0,1000,North Indian,Dc Chowk,34.0
+464354,Prahlad Nagar,Ahmedabad,Reyansh'S Kitchen,500.0,2.9,80,Desserts,Prahlad Nagar,50.0
+76601,Banjara Hills,Hyderabad,Skypark Cafe,500.0,4.0,500,"Cafe, Chinese, Continental",Road No 12,61.0
+12434,Mumbai,Mumbai,J.J Jalebi,100.0,3.6,500,"Desserts, Sweets",Lbs Marg,25.0
+408650,Himayath Nagar,Hyderabad,Biryani Society,,2.9,80,"Indian, Biryani, Combo",Himayath Nagar,37.0
+414556,Himayath Nagar,Hyderabad,House Of Burger,150.0,2.9,80,"Fast Food, Beverages",,43.0
+385368,Kalyani Nagar,Pune,GETAWHEY- HEALTHY ICE CREAM,300.0,2.9,80,Ice Cream,Kalyani Nagar,51.0
+443155,Kothapet & Dilsukhnagar,Hyderabad,A M Shah Haleem,500.0,2.9,80,Indian,Kothapet & Dilsukhnagar,33.0
+31265,Sector 7 Rohini,Delhi,The Cake Cafe,350.0,4.1,500,"Bakery, Chinese",Sector 7 Rohini,33.0
